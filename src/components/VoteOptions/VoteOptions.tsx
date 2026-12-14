@@ -2,13 +2,13 @@ import styles from "./VoteOptions.module.css";
 import clsx from "clsx";
 import type { VoteType } from "@/types/votes";
 
-type VoteOptionProps = {
+type VoteOptionsProps = {
   onVote: (type: VoteType) => void;
   onReset: () => void;
   canReset: boolean;
 };
 
-export function VoteOptions({ onVote, onReset, canReset }: VoteOptionProps) {
+export function VoteOptions({ onVote, onReset, canReset }: VoteOptionsProps) {
   return (
     <div className={styles.container}>
       <button
